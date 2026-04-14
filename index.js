@@ -1,1 +1,5 @@
-console.log("GH_PR_extractor npm project ready.");
+#!/usr/bin/env node
+const { runCli } = require("./src/cli");
+
+runCli(process.argv);
+

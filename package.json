@@ -1,14 +1,23 @@
 {
   "name": "gh_pr_extractor",
   "version": "1.0.0",
-  "description": "",
+  "description": "Fetch all open PRs across a group of GitHub repositories via gh CLI",
   "main": "index.js",
+  "bin": {
+    "gh-pr-extractor": "./index.js",
+    "prex": "./index.js"
+  },
   "scripts": {
     "start": "node index.js",
+    "prs": "node index.js",
+    "prs:md": "node index.js --md",
     "test": "echo \"No tests configured\""
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
 }

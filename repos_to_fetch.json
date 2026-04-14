@@ -1,0 +1,24 @@
+{
+    "repoUrlTemplate": "https://github.com/stringit/{project}.git",
+    "IL":  [
+    "ATOMCommonCPP",
+    "ATOMCommonLib",
+    "AtomMachinePanel",
+    "AxisEditor",
+    "CommonSides",
+    "DXFConverter",
+    "ILFashion",
+    "InteractiveLayout",
+    "IPCSystem",
+    "JobControlPanel",
+    "LogCleaner",
+    "NestBudget",
+    "OEE",
+    "PDFLayout",
+    "PolygonMesh",
+    "SpotReader",
+    "VRX",
+    "WCF",
+    "WtcIsac"
+  ]
+}
