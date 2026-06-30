@@ -1,0 +1,1870 @@
+{
+  "group": "IL",
+  "generatedAt": "2026-06-30T09:30:08.448Z",
+  "staleDays": 14,
+  "repos": [
+    {
+      "project": "ATOMCommonCPP",
+      "repo": "stringit/ATOMCommonCPP",
+      "defaultBranch": "develop",
+      "totalBranches": 20,
+      "staleBranches": 16,
+      "noPrBranches": 4,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "AddChcol",
+          "author": "Denis-Scarabottolo",
+          "lastCommitDate": "2021-07-02T14:00:11Z",
+          "ageInDays": 1823,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1912",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-09-09T09:56:30Z",
+          "ageInDays": 658,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T09:10:22Z",
+          "ageInDays": 588,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2018-UNICODE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-21T12:46:37Z",
+          "ageInDays": 585,
+          "aheadBy": 8,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026-TEST-4",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-22T16:18:24Z",
+          "ageInDays": 584,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026-TEST-5",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-01-30T13:20:30Z",
+          "ageInDays": 515,
+          "aheadBy": 65,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2208-GROUP-SIZES",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-03-28T11:24:07Z",
+          "ageInDays": 458,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "bugfix/IL-2209",
+          "author": "Luca-Almasio",
+          "lastCommitDate": "2025-04-23T08:08:55Z",
+          "ageInDays": 433,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2280",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-06-27T14:33:09Z",
+          "ageInDays": 367,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2312",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-07-29T12:43:35Z",
+          "ageInDays": 335,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2255",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-10-08T14:39:49Z",
+          "ageInDays": 264,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/sub-pr-90",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-24T09:22:25Z",
+          "ageInDays": 98,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/sub-pr-90-again",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-24T11:20:12Z",
+          "ageInDays": 97,
+          "aheadBy": 7,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DXFC-93",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-10T08:57:57Z",
+          "ageInDays": 81,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-04T09:23:29Z",
+          "ageInDays": 26,
+          "aheadBy": 5,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "afcadv18-unit-test",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:46:11Z",
+          "ageInDays": 26,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2750",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-16T14:00:11Z",
+          "ageInDays": 13,
+          "aheadBy": 1,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "improvements-feb26-2",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-25T12:31:32Z",
+          "ageInDays": 4,
+          "aheadBy": 6,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-fixes-feb26",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-25T12:10:18Z",
+          "ageInDays": 4,
+          "aheadBy": 1,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2709-Multi-material-information-to-OEE",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2026-06-29T16:25:58Z",
+          "ageInDays": 0,
+          "aheadBy": 3,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "ATOMCommonLib",
+      "repo": "stringit/ATOMCommonLib",
+      "defaultBranch": "develop",
+      "totalBranches": 19,
+      "staleBranches": 16,
+      "noPrBranches": 2,
+      "activeBranches": 1,
+      "branches": [
+        {
+          "name": "feature/Bid1-update-db-1-10",
+          "author": "matteotirloni",
+          "lastCommitDate": "2021-07-07T10:03:34Z",
+          "ageInDays": 1818,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Feature-Bid1_Proxy",
+          "author": "SciaccaAlan",
+          "lastCommitDate": "2021-09-02T10:07:26Z",
+          "ageInDays": 1761,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IOL_Prog",
+          "author": "RobertoMandelli",
+          "lastCommitDate": "2023-07-10T08:56:43Z",
+          "ageInDays": 1086,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/intlay_v2",
+          "author": "MundoBezier",
+          "lastCommitDate": "2024-06-28T06:52:46Z",
+          "ageInDays": 732,
+          "aheadBy": 7,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1927",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2024-10-02T09:28:07Z",
+          "ageInDays": 636,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "NET-8-UPGRADE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-14T13:54:15Z",
+          "ageInDays": 592,
+          "aheadBy": 12,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:35:55Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-01-30T13:20:30Z",
+          "ageInDays": 515,
+          "aheadBy": 29,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "OPTSIDES-FIXES",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-02-12T14:11:24Z",
+          "ageInDays": 502,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2280",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-06-17T13:28:35Z",
+          "ageInDays": 377,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-porting",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-09-23T14:27:30Z",
+          "ageInDays": 279,
+          "aheadBy": 7,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-porting-master",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-11-24T12:49:23Z",
+          "ageInDays": 217,
+          "aheadBy": 19,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/sub-pr-113",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-02T14:46:08Z",
+          "ageInDays": 119,
+          "aheadBy": 11,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DXFC-93",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-10T08:57:56Z",
+          "ageInDays": 81,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:48:12Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "Copilot",
+          "lastCommitDate": "2026-06-11T10:16:20Z",
+          "ageInDays": 18,
+          "aheadBy": 26,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-fixes-feb26",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-23T07:07:23Z",
+          "ageInDays": 7,
+          "aheadBy": 0,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "improvements-feb26-2",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-25T12:33:21Z",
+          "ageInDays": 4,
+          "aheadBy": 3,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2748",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2026-06-29T12:36:14Z",
+          "ageInDays": 0,
+          "aheadBy": 30,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 132,
+            "title": "Il 2748",
+            "url": "https://github.com/stringit/ATOMCommonLib/pull/132"
+          }
+        }
+      ]
+    },
+    {
+      "project": "AtomMachinePanel",
+      "repo": "stringit/AtomMachinePanel",
+      "defaultBranch": "develop",
+      "totalBranches": 7,
+      "staleBranches": 7,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "Implementing_IPC",
+          "author": "SciaccaAlan",
+          "lastCommitDate": "2021-09-02T10:06:05Z",
+          "ageInDays": 1761,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "AMP_ECO",
+          "author": "MatteoVolpino",
+          "lastCommitDate": "2024-10-22T06:46:59Z",
+          "ageInDays": 616,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:35:55Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/AMP-38",
+          "author": "RizzoAndrea",
+          "lastCommitDate": "2025-05-07T11:56:24Z",
+          "ageInDays": 418,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "AMP-41",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-09-02T12:10:23Z",
+          "ageInDays": 300,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Gest_Piezo",
+          "author": "RobertoMandelli",
+          "lastCommitDate": "2026-02-27T15:43:46Z",
+          "ageInDays": 122,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:49:00Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "AxisEditor",
+      "repo": "stringit/AxisEditor",
+      "defaultBranch": "develop",
+      "totalBranches": 1,
+      "staleBranches": 1,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "MatteoVolpino",
+          "lastCommitDate": "2023-11-06T15:48:06Z",
+          "ageInDays": 966,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "CommonSides",
+      "repo": "stringit/CommonSides",
+      "defaultBranch": "develop",
+      "totalBranches": 6,
+      "staleBranches": 6,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2024-06-25T09:50:01Z",
+          "ageInDays": 734,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-01-20T10:38:32Z",
+          "ageInDays": 525,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "OPTSIDES-FIXES",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-02-13T08:47:52Z",
+          "ageInDays": 502,
+          "aheadBy": 5,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "work-in-progress",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2025-06-17T08:59:43Z",
+          "ageInDays": 378,
+          "aheadBy": 52,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DXFC-93",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-10T08:57:59Z",
+          "ageInDays": 81,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:49:26Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "DXFConverter",
+      "repo": "stringit/DXFConverter",
+      "defaultBranch": "develop",
+      "totalBranches": 4,
+      "staleBranches": 3,
+      "noPrBranches": 1,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T09:09:03Z",
+          "ageInDays": 588,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2018-UNICODE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-20T16:23:07Z",
+          "ageInDays": 586,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DXFC-93",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-10T08:57:58Z",
+          "ageInDays": 81,
+          "aheadBy": 15,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-fixes-feb26",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-06-23T09:55:03Z",
+          "ageInDays": 6,
+          "aheadBy": 0,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "ILFashion",
+      "repo": "stringit/ILFashion",
+      "defaultBranch": "develop",
+      "totalBranches": 20,
+      "staleBranches": 19,
+      "noPrBranches": 0,
+      "activeBranches": 1,
+      "branches": [
+        {
+          "name": "ILF-188-datasource-jcp",
+          "author": "SciaccaAlan",
+          "lastCommitDate": "2021-07-08T13:16:14Z",
+          "ageInDays": 1817,
+          "aheadBy": 9,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "jcp-windows-xaml",
+          "author": "SciaccaAlan",
+          "lastCommitDate": "2021-07-13T07:29:50Z",
+          "ageInDays": 1813,
+          "aheadBy": 28,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-380-Laser-Calibration_Guest_Version",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2021-11-08T10:57:32Z",
+          "ageInDays": 1694,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/intlay_v2",
+          "author": "Marco Ricciardelli",
+          "lastCommitDate": "2024-05-09T07:33:45Z",
+          "ageInDays": 782,
+          "aheadBy": 14,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1927",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2024-10-10T10:30:55Z",
+          "ageInDays": 627,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:35:57Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-01-17T15:24:00Z",
+          "ageInDays": 528,
+          "aheadBy": null,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2235",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-04-28T14:39:05Z",
+          "ageInDays": 427,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2160",
+          "author": "RizzoAndrea",
+          "lastCommitDate": "2025-05-08T09:26:13Z",
+          "ageInDays": 418,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "bugfix/IL-2342-NC-Bugs-for-Simac2025",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2025-09-11T16:25:21Z",
+          "ageInDays": 291,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2163",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-10-21T07:55:24Z",
+          "ageInDays": 252,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "task/IL-2412",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-10-21T07:55:24Z",
+          "ageInDays": 252,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2471",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-01-28T08:37:36Z",
+          "ageInDays": 153,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2473",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-01-30T16:11:50Z",
+          "ageInDays": 150,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "jobmanager-section-barcode",
+          "author": "RizzoAndrea",
+          "lastCommitDate": "2026-02-12T15:38:40Z",
+          "ageInDays": 137,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "louis-vuitton",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2026-02-23T11:30:56Z",
+          "ageInDays": 126,
+          "aheadBy": 21,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-30T07:09:06Z",
+          "ageInDays": 61,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/il-2675_remove_nsdb30use_setting",
+          "author": "JacopoLuri2nd",
+          "lastCommitDate": "2026-05-11T09:10:41Z",
+          "ageInDays": 50,
+          "aheadBy": 7,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": {
+            "number": 223,
+            "title": "Feature/il 2675 remove nsdb30use setting",
+            "url": "https://github.com/stringit/ILFashion/pull/223"
+          }
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:49:54Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2748",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-24T12:10:34Z",
+          "ageInDays": 5,
+          "aheadBy": 1,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 227,
+            "title": "[IL-2748]",
+            "url": "https://github.com/stringit/ILFashion/pull/227"
+          }
+        }
+      ]
+    },
+    {
+      "project": "InteractiveLayout",
+      "repo": "stringit/InteractiveLayout",
+      "defaultBranch": "develop",
+      "totalBranches": 39,
+      "staleBranches": 28,
+      "noPrBranches": 8,
+      "activeBranches": 3,
+      "branches": [
+        {
+          "name": "feature/NN-601",
+          "author": "stringit-acarioli",
+          "lastCommitDate": "2023-01-19T09:26:08Z",
+          "ageInDays": 1258,
+          "aheadBy": 21,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "bugfix/IL-1744",
+          "author": "Denis-Scarabottolo",
+          "lastCommitDate": "2024-04-22T07:39:55Z",
+          "ageInDays": 799,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "release/v0.0.18",
+          "author": "saraAntreem",
+          "lastCommitDate": "2024-06-07T09:08:44Z",
+          "ageInDays": 753,
+          "aheadBy": 159,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "vcpkg-versioning",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2024-10-01T07:35:43Z",
+          "ageInDays": 637,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1927",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2024-10-16T15:34:56Z",
+          "ageInDays": 621,
+          "aheadBy": 5,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "NET-8-UPGRADE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-05T15:11:36Z",
+          "ageInDays": 601,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:01Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2018-UNICODE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-21T12:46:36Z",
+          "ageInDays": 585,
+          "aheadBy": 12,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/Test_w_runfixWin10",
+          "author": "MileoChristian",
+          "lastCommitDate": "2024-11-22T16:13:21Z",
+          "ageInDays": 584,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DemoMari-NCFlex-04-04-25",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2025-04-07T13:25:50Z",
+          "ageInDays": 448,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2208-GROUP-SIZES",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-05-09T14:11:41Z",
+          "ageInDays": 416,
+          "aheadBy": 25,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2208-GROUP-SIZES-MASTER",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-05-12T14:03:32Z",
+          "ageInDays": 413,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2194-NSDB20",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-06-03T08:06:01Z",
+          "ageInDays": 392,
+          "aheadBy": 13,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2194-MASTER",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-06-06T07:15:09Z",
+          "ageInDays": 389,
+          "aheadBy": 51,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2163",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-11-04T09:25:59Z",
+          "ageInDays": 238,
+          "aheadBy": 31,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": {
+            "number": 769,
+            "title": "Feature/il 2163",
+            "url": "https://github.com/stringit/InteractiveLayout/pull/769"
+          }
+        },
+        {
+          "name": "task/IL-2412",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-12-05T13:38:34Z",
+          "ageInDays": 206,
+          "aheadBy": 35,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2472",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-01-16T12:45:04Z",
+          "ageInDays": 164,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2530",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2026-02-16T14:25:25Z",
+          "ageInDays": 133,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/sub-pr-811",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-09T11:34:29Z",
+          "ageInDays": 112,
+          "aheadBy": 13,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/il-2579-fix-registration-issue",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-16T13:41:44Z",
+          "ageInDays": 105,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "copilot/fix-rest-hide-registration-issue",
+          "author": "Copilot",
+          "lastCommitDate": "2026-03-18T11:18:09Z",
+          "ageInDays": 103,
+          "aheadBy": 25,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "DXFC-93",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-04-10T08:57:55Z",
+          "ageInDays": 81,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "louis-vuitton",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2026-04-22T13:58:59Z",
+          "ageInDays": 68,
+          "aheadBy": 115,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2593-layout-status",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2026-04-24T13:30:47Z",
+          "ageInDays": 66,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "PM-168",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-05-12T07:58:43Z",
+          "ageInDays": 49,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/il-2676_remobe_nsdb20_dependent_2675",
+          "author": "JacopoLuri2nd",
+          "lastCommitDate": "2026-05-18T08:22:26Z",
+          "ageInDays": 43,
+          "aheadBy": 9,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:50:18Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2524",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-10T09:58:38Z",
+          "ageInDays": 19,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2756-add-copilot-instructions",
+          "author": "dpette",
+          "lastCommitDate": "2026-06-16T15:01:00Z",
+          "ageInDays": 13,
+          "aheadBy": 2,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/il-2675_remove_nsdb30use_setting",
+          "author": "JacopoLuri2nd",
+          "lastCommitDate": "2026-06-16T15:42:16Z",
+          "ageInDays": 13,
+          "aheadBy": 34,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 845,
+            "title": "Feature/il 2675 remove nsdb30use setting",
+            "url": "https://github.com/stringit/InteractiveLayout/pull/845"
+          }
+        },
+        {
+          "name": "IL-2682",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-19T08:46:51Z",
+          "ageInDays": 11,
+          "aheadBy": 20,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2650",
+          "author": "Denis-Scarabottolo",
+          "lastCommitDate": "2026-06-19T09:42:16Z",
+          "ageInDays": 10,
+          "aheadBy": 2,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "AFE_with_absolute_encoder",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-06-23T07:52:02Z",
+          "ageInDays": 7,
+          "aheadBy": 2,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-06-22T14:46:08Z",
+          "ageInDays": 7,
+          "aheadBy": 111,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "ini-fixes-feb26",
+          "author": "JacopoLuri2nd",
+          "lastCommitDate": "2026-06-23T07:11:22Z",
+          "ageInDays": 7,
+          "aheadBy": 0,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "intlay-close-crash",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-23T15:10:53Z",
+          "ageInDays": 6,
+          "aheadBy": 6,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 847,
+            "title": "Intlay close crash",
+            "url": "https://github.com/stringit/InteractiveLayout/pull/847"
+          }
+        },
+        {
+          "name": "improvements-feb26-2",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-25T12:33:48Z",
+          "ageInDays": 4,
+          "aheadBy": 3,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2709-Multi-material-information-to-OEE",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2026-06-29T16:33:53Z",
+          "ageInDays": 0,
+          "aheadBy": 11,
+          "isStale": false,
+          "category": "noPr",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/il-2739-API-client",
+          "author": "JacopoLuri2nd",
+          "lastCommitDate": "2026-06-29T10:42:10Z",
+          "ageInDays": 0,
+          "aheadBy": 20,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 860,
+            "title": "Feature/il 2739 api client",
+            "url": "https://github.com/stringit/InteractiveLayout/pull/860"
+          }
+        }
+      ]
+    },
+    {
+      "project": "IPCSystem",
+      "repo": "stringit/IPCSystem",
+      "defaultBranch": "develop",
+      "totalBranches": 2,
+      "staleBranches": 2,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:01Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2707-UTF8",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2026-05-27T13:07:59Z",
+          "ageInDays": 33,
+          "aheadBy": 6,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "JobControlPanel",
+      "repo": "stringit/JobControlPanel",
+      "defaultBranch": "develop",
+      "totalBranches": 10,
+      "staleBranches": 10,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-264-ipcsystem-in-jcp",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2021-10-01T06:58:46Z",
+          "ageInDays": 1733,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-1868",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2024-07-11T10:17:38Z",
+          "ageInDays": 718,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "Luca-Almasio",
+          "lastCommitDate": "2024-11-07T11:12:50Z",
+          "ageInDays": 599,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-1572",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2024-11-26T16:23:08Z",
+          "ageInDays": 580,
+          "aheadBy": 3,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/merge-activation",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2025-02-18T14:13:50Z",
+          "ageInDays": 496,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-2100-Change_JCP_UI",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2025-03-07T09:28:12Z",
+          "ageInDays": 480,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/IL-42-JCP-JM-connection",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2025-04-02T07:18:11Z",
+          "ageInDays": 454,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": {
+            "number": 29,
+            "title": "Feature/il 42 jcp jm connection",
+            "url": "https://github.com/stringit/JobControlPanel/pull/29"
+          }
+        },
+        {
+          "name": "feature/IL-2163",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-11-04T09:33:59Z",
+          "ageInDays": 237,
+          "aheadBy": 47,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": {
+            "number": 30,
+            "title": "Feature/il 2163",
+            "url": "https://github.com/stringit/JobControlPanel/pull/30"
+          }
+        },
+        {
+          "name": "task/IL-2412",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2025-12-05T14:27:35Z",
+          "ageInDays": 206,
+          "aheadBy": 51,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:51:07Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "LogCleaner",
+      "repo": "stringit/LogCleaner",
+      "defaultBranch": "develop",
+      "totalBranches": 1,
+      "staleBranches": 1,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2024-02-26T11:15:03Z",
+          "ageInDays": 854,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "NestBudget",
+      "repo": "stringit/NestBudget",
+      "defaultBranch": "develop",
+      "totalBranches": 6,
+      "staleBranches": 6,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "feature/IL-353-Solve-reported-bugs",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2022-01-25T12:56:21Z",
+          "ageInDays": 1616,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "study/IL-1363-Prepare-NestBudget-for-Isac-alignment",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2023-06-23T11:18:10Z",
+          "ageInDays": 1102,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:02Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/NN-1128",
+          "author": "stringit-acarioli",
+          "lastCommitDate": "2025-08-27T12:44:29Z",
+          "ageInDays": 306,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": {
+            "number": 17,
+            "title": "NN-1128: add a self-contained sln to compile NestBudget",
+            "url": "https://github.com/stringit/NestBudget/pull/17"
+          }
+        },
+        {
+          "name": "feature/IL-2665-Add-Slovak-language",
+          "author": "AAndresAtom",
+          "lastCommitDate": "2026-05-07T09:14:16Z",
+          "ageInDays": 54,
+          "aheadBy": 27,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:51:30Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "OEE",
+      "repo": "stringit/OEE",
+      "defaultBranch": "develop",
+      "totalBranches": 5,
+      "staleBranches": 5,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "NET-8-UPGRADE",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-10-31T15:27:32Z",
+          "ageInDays": 606,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:02Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2026",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2025-01-17T13:49:57Z",
+          "ageInDays": 528,
+          "aheadBy": 2,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "chore/JM-2480",
+          "author": "stringit-sbasso",
+          "lastCommitDate": "2026-04-24T06:42:49Z",
+          "ageInDays": 67,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:52:07Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "PDFLayout",
+      "repo": "stringit/PDFLayout",
+      "defaultBranch": "develop",
+      "totalBranches": 2,
+      "staleBranches": 2,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "RizzoAndrea",
+          "lastCommitDate": "2024-04-05T10:41:28Z",
+          "ageInDays": 815,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:52:36Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "PolygonMesh",
+      "repo": "stringit/PolygonMesh",
+      "defaultBranch": "develop",
+      "totalBranches": 1,
+      "staleBranches": 1,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "MileoChristian",
+          "lastCommitDate": "2021-08-31T06:43:30Z",
+          "ageInDays": 1764,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "SpotReader",
+      "repo": "stringit/SpotReader",
+      "defaultBranch": "develop",
+      "totalBranches": 5,
+      "staleBranches": 4,
+      "noPrBranches": 0,
+      "activeBranches": 1,
+      "branches": [
+        {
+          "name": "bugfix/IL-1337",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2023-06-06T15:21:03Z",
+          "ageInDays": 1119,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "stringit-aamoruso",
+          "lastCommitDate": "2024-10-29T09:30:18Z",
+          "ageInDays": 608,
+          "aheadBy": 0,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2663",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-04-30T12:22:07Z",
+          "ageInDays": 60,
+          "aheadBy": 76,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-06-08T15:23:10Z",
+          "ageInDays": 21,
+          "aheadBy": null,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2765",
+          "author": "MassimoZanzola",
+          "lastCommitDate": "2026-06-26T10:43:17Z",
+          "ageInDays": 3,
+          "aheadBy": null,
+          "isStale": false,
+          "category": "active",
+          "associatedPr": {
+            "number": 9,
+            "title": "Il 2765",
+            "url": "https://github.com/stringit/SpotReader/pull/9"
+          }
+        }
+      ]
+    },
+    {
+      "project": "VRX",
+      "repo": "stringit/VRX",
+      "defaultBranch": "develop",
+      "totalBranches": 9,
+      "staleBranches": 9,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "feature/PM-39-angles_with_area_search",
+          "author": "MorelliAnna",
+          "lastCommitDate": "2022-04-11T11:57:17Z",
+          "ageInDays": 1540,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:03Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/PM-109",
+          "author": "MileoChristian",
+          "lastCommitDate": "2024-11-22T13:38:11Z",
+          "ageInDays": 584,
+          "aheadBy": 11,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "feature/MulticameraWithErrorsCheckIntegrationTest",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2025-01-17T15:15:46Z",
+          "ageInDays": 528,
+          "aheadBy": 14,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-1927",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2025-02-03T11:07:53Z",
+          "ageInDays": 511,
+          "aheadBy": 4,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "ui-2.0",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2025-02-03T10:54:50Z",
+          "ageInDays": 511,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "IL-2489",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-01-29T10:25:51Z",
+          "ageInDays": 151,
+          "aheadBy": 15,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:53:51Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-06-10T08:45:05Z",
+          "ageInDays": 20,
+          "aheadBy": 33,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "WCF",
+      "repo": "stringit/WCF",
+      "defaultBranch": "develop",
+      "totalBranches": 3,
+      "staleBranches": 3,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:03Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "Epic-IL-2490",
+          "author": "AntonioCaputoAtom",
+          "lastCommitDate": "2026-02-16T12:53:56Z",
+          "ageInDays": 133,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        },
+        {
+          "name": "dotnetbar-remove",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2026-06-03T11:54:10Z",
+          "ageInDays": 26,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    },
+    {
+      "project": "WtcIsac",
+      "repo": "stringit/WtcIsac",
+      "defaultBranch": "develop",
+      "totalBranches": 1,
+      "staleBranches": 1,
+      "noPrBranches": 0,
+      "activeBranches": 0,
+      "branches": [
+        {
+          "name": "IL-1949-UTF8",
+          "author": "lizzosgabriele",
+          "lastCommitDate": "2024-11-19T08:36:04Z",
+          "ageInDays": 588,
+          "aheadBy": 1,
+          "isStale": true,
+          "category": "stale",
+          "associatedPr": null
+        }
+      ]
+    }
+  ]
+}

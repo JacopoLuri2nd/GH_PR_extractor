@@ -73,6 +73,67 @@ function buildMarkdownReport(result) {
 	return lines.join("\n");
 }
 
+function buildBranchesMarkdownSection(branchesResult) {
+	const lines = [];
+	lines.push("---");
+	lines.push("");
+	lines.push(`## Branches Summary (${branchesResult.group})`);
+	lines.push("");
+	lines.push(`Stale threshold: ${branchesResult.staleDays} days without commits`);
+	lines.push("");
+	lines.push("| Project | Total | Stale | No PR | Active (with PR) |");
+	lines.push("| --- | ---: | ---: | ---: | ---: |");
+
+	for (const repoInfo of branchesResult.repos) {
+		if (repoInfo.error) {
+			lines.push(`| ${escapeMd(repoInfo.project)} | ⚠️ ${escapeMd(repoInfo.error)} | | | |`);
+		} else {
+			lines.push(
+				`| ${escapeMd(repoInfo.project)} | ${repoInfo.totalBranches} | ${repoInfo.staleBranches} | ${repoInfo.noPrBranches} | ${repoInfo.activeBranches} |`
+			);
+		}
+	}
+
+	lines.push("");
+	lines.push("## Branch Details");
+
+	const categories = [
+		{ key: "stale", label: "Stale branches (no commits in last N days)" },
+		{ key: "noPr", label: "Branches without an open PR" },
+		{ key: "active", label: "Active branches (with open PR)" }
+	];
+
+	for (const repoInfo of branchesResult.repos) {
+		if (repoInfo.error || !repoInfo.branches || repoInfo.branches.length === 0) continue;
+
+		lines.push("");
+		lines.push(`### ${repoInfo.project}`);
+
+		for (const { key, label } of categories) {
+			const group = repoInfo.branches.filter((b) => b.category === key);
+			if (group.length === 0) continue;
+
+			lines.push("");
+			lines.push(`#### ${label} (${group.length})`);
+			lines.push("");
+			lines.push("| Branch | Author | Last commit | Age (days) | Commits ahead | PR |");
+			lines.push("| --- | --- | --- | ---: | ---: | --- |");
+
+			for (const branch of group) {
+				const pr = branch.associatedPr;
+				const prCell = pr ? `[#${pr.number}](${pr.url})` : "-";
+				lines.push(
+					`| ${escapeMd(branch.name)} | ${escapeMd(branch.author || "-")} | ${toEuDate(branch.lastCommitDate)} | ${branch.ageInDays ?? "-"} | ${branch.aheadBy ?? "-"} | ${prCell} |`
+				);
+			}
+		}
+	}
+
+	lines.push("");
+	return lines.join("\n");
+}
+
 module.exports = {
-	buildMarkdownReport
+	buildMarkdownReport,
+	buildBranchesMarkdownSection
 };

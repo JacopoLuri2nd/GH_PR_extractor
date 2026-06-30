@@ -1,7 +1,7 @@
 # prex
 
-CLI tool to fetch all **open Pull Requests** across a group of GitHub repositories.
-Every run saves a timestamped JSON snapshot in `history/` for sprint KPI tracking (e.g. _numero di PR aperte per sprint_).
+CLI tool to fetch **open Pull Requests** and **branch state** across a group of GitHub repositories.
+Every run saves timestamped JSON snapshots in `history/` (PRs) and `branches_history/` (branches) for sprint retrospective tracking.
 
 ---
 
@@ -205,3 +205,60 @@ history/
 ├── open_prs_IL_2026-04-14_09-00.json   ← end of sprint N / start of sprint N+1
 └── ...
 ```
+
+---
+
+## Branches analysis
+
+Every run also fetches branch state for each repo in the group and saves a snapshot in `branches_history/` (separate from `history/`).
+
+### Branch categories
+
+| Category | Criteria |
+| --- | --- |
+| **Stale** | No commits in the last 14 days |
+| **No PR** | No open PR associated, last commit < 14 days |
+| **Active** | Has an open PR associated |
+
+### Fields per branch
+
+| Field | Description |
+| --- | --- |
+| `name` | Branch name |
+| `author` | GitHub login of the last committer |
+| `lastCommitDate` | ISO date of the last commit |
+| `ageInDays` | Days since last commit |
+| `aheadBy` | Commits ahead of the default branch (`main`) |
+| `isStale` | `true` if age ≥ 14 days |
+| `category` | `stale` \| `noPr` \| `active` |
+| `associatedPr` | `{ number, title, url }` if an open PR targets this branch, otherwise `null` |
+
+### Branches snapshot structure
+
+```json
+{
+  "group": "IL",
+  "generatedAt": "2026-06-30T08:00:00.000Z",
+  "staleDays": 14,
+  "repos": [
+    {
+      "project": "RepoOne",
+      "repo": "your-org/RepoOne",
+      "defaultBranch": "main",
+      "totalBranches": 8,
+      "staleBranches": 2,
+      "noPrBranches": 3,
+      "activeBranches": 3,
+      "branches": [...]
+    }
+  ]
+}
+```
+
+Filename format: `branches_<group>_<YYYY-MM-DD_HH-mm>.json`
+
+### Markdown / console output
+
+Branch data is appended below the existing PR summary, with:
+1. **Branches Summary** table — one row per repo with counts per category.
+2. **Branch Details** section — per repo and category, listing each branch with author, last commit date, age, commits ahead of `main`, and linked PR if present.

@@ -1,4 +1,6 @@
 node_modules/
 history/
+branch_history/
 open_prs.json
 open_prs_summary.md
+retro*
